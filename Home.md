@@ -1,1 +1,3 @@
-Welcome to the MapContrib wiki!
+# Utilisation de MapContrib
+## Comme contributeur OpenStreetMap
+
