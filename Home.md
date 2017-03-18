@@ -3,6 +3,7 @@
 ## Users
 
 The user documentation is in the official OpenStreetMap wiki:
+
 http://wiki.openstreetmap.org/wiki/MapContrib
 
 ## Instance administrator
