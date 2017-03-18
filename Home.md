@@ -1,4 +1,4 @@
-# MapContrib
+# MapContrib's technical wiki
 
 ## Users
 
