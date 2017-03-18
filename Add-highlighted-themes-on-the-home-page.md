@@ -1,1 +1,0 @@
-# Add highlighted themes on the home page
