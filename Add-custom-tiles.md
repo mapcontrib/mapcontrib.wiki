@@ -1,5 +1,3 @@
-# Add custom tiles
-
 By default, MapContrib handles several tiles source but the instance administrator can add some custom ones by modifying its configuration.
 
 In the `config` folder, create a `local.yml` file if it does not already exist and add that content in it:
