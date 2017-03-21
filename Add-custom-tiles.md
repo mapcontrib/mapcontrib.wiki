@@ -8,6 +8,7 @@ client:
         osm:
             name: OpenStreetMap
             attribution: Data &copy; <a href="http://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">OpenStreetMap</a>
+            changesetAttribution: A custom attribution added to contributions changeset
             urlTemplate:
                 - https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
             minZoom: 0
