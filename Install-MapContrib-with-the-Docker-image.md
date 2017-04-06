@@ -24,3 +24,15 @@ client:
 ```
 $ docker run -d -p "8080:8080" -v `pwd`/config/local.yml:/mapcontrib/config/local.yml mapcontrib/mapcontrib
 ```
+
+## Sample docker-compose.yml
+
+``` yaml
+mapcontrib:
+    image: mapcontrib/mapcontrib:latest
+    restart: always
+    volumes:
+        - ./volumes/config/local.yml:/mapcontrib/config/local.yml
+        - ./volumes/files:/mapcontrib/public/files
+        - ./volumes/mongo:/var/lib/mongo
+```
