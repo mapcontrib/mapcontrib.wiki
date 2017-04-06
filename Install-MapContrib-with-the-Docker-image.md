@@ -34,5 +34,5 @@ mapcontrib:
     volumes:
         - ./volumes/config/local.yml:/mapcontrib/config/local.yml
         - ./volumes/files:/mapcontrib/public/files
-        - ./volumes/mongo:/var/lib/mongo
+        - ./volumes/mongo:/var/lib/mongodb
 ```
