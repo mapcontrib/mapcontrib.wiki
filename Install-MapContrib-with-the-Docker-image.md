@@ -22,5 +22,5 @@ client:
 ## Launch the server
 
 ```
-$ docker run -d -p "80:80" -v `pwd`/config/local.yml:/mapcontrib/config/local.yml mapcontrib/mapcontrib
+$ docker run -d -p "8080:8080" -v `pwd`/config/local.yml:/mapcontrib/config/local.yml mapcontrib/mapcontrib
 ```
