@@ -8,6 +8,14 @@ $ docker pull mapcontrib/mapcontrib
 
 ## OpenStreetMap tokens
 
+Configure OSM.org OAuth with
+* Callback URL: http://[you-server]/auth/callback
+* Request the following permissions from the user:
+  * [x] read their user preferences
+  * [x] modify the map
+  * [x] modify notes
+
+
 The user authentification is based on the OSM OAuth service. So you have to register a new app on [osm.org](https://openstreetmap.org). When done, you will have two tokens to put in a new `config/local.yml` file.
 
 Your `config/local.yml` file have to look like that:
