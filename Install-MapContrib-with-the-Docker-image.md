@@ -18,6 +18,8 @@ client:
     oauthSecret: OAUTH_SECRET_FROM_OSM
 ```
 
+The callback URL is `http://[your-server]/auth/callback`.
+
 
 ## Launch the server
 
@@ -28,11 +30,24 @@ $ docker run -d -p "8080:8080" -v `pwd`/config/local.yml:/mapcontrib/config/loca
 ## Sample docker-compose.yml
 
 ``` yaml
-mapcontrib:
-    image: mapcontrib/mapcontrib:latest
-    restart: always
-    volumes:
-        - ./volumes/config/local.yml:/mapcontrib/config/local.yml
-        - ./volumes/files:/mapcontrib/public/files
-        - ./volumes/mongo:/var/lib/mongodb
+version: '2'
+services:
+    mongo:
+        image: mongo:2.6.11
+        expose:
+            - "27017"
+        volumes:
+            - ./volumes/mongo:/data/db
+
+    mapcontrib:
+        image: mapcontrib/mapcontrib:latest
+        restart: always
+        environment:
+            - NODE_CONFIG={"mongodb":{"host":"mongo"}}
+        volumes:
+            - ./volumes/config/local.yml:/mapcontrib/config/local.yml
+            - ./volumes/files:/mapcontrib/public/files
+            - ./volumes/mongo:/var/lib/mongodb
+        ports:
+            - 8080:8080
 ```
