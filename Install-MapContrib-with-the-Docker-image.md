@@ -18,8 +18,6 @@ client:
     oauthSecret: OAUTH_SECRET_FROM_OSM
 ```
 
-The callback URL is `http://[your-server]/auth/callback`.
-
 
 ## Launch the server
 
